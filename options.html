@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css"><title>GameBlock settings</title></head>
+<body class="settings">
+<main>
+<header><div class="mark">G</div><div><h1>GameBlock</h1><p>Your commitment, your choice.</p></div></header>
+<section class="panel">
+  <div class="eyebrow">COMMITMENT</div>
+  <h2 id="currentStatus">No active commitment</h2>
+  <p class="muted" id="currentDetails">When you're ready, choose a period below.</p>
+  <label for="period">Commitment length</label>
+  <select id="period">
+    <option value="1">1 day</option><option value="7">7 days</option>
+    <option value="30" selected>30 days</option><option value="60">60 days</option>
+    <option value="90">90 days</option>
+  </select>
+  <button id="start" class="primary">Start commitment</button>
+  <p class="hint">Starting a commitment immediately enables the built-in and custom website blocklist in this browser.</p>
+</section>
+<section class="panel">
+  <div class="eyebrow">CUSTOM BLOCKLIST</div>
+  <h2>Add websites</h2>
+  <p class="muted">Enter a domain such as example-game.com. Do not include https:// or a page path.</p>
+  <div class="addrow"><input id="domain" placeholder="example-game.com"><button id="add" class="secondary">Add</button></div>
+  <ul id="domains"></ul>
+</section>
+<section class="panel">
+  <div class="eyebrow">CANCELLATION</div>
+  <h2>Change your mind?</h2>
+  <p class="muted">You can request cancellation. GameBlock uses a 24-hour reflection period before removing website restrictions. An emergency override is always available.</p>
+  <button id="cancel" class="secondary">Request cancellation</button>
+  <button id="emergency" class="textbutton">Use emergency override</button>
+  <p id="message" class="hint" role="status"></p>
+</section>
+<footer>GameBlock v0.1 · Local-first · No account required</footer>
+</main><script src="options.js"></script></body></html>

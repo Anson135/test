@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "GameBlock",
+  "version": "0.1.0",
+  "description": "A voluntary commitment-based blocker for gaming websites.",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest",
+    "alarms"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "GameBlock",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js"
+  }
+}
